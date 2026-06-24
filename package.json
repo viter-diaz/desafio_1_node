@@ -1,0 +1,14 @@
+{
+  "name": "desafio_1_node",
+  "version": "1.0.0",
+  "description": "Simulador de corrida Mario Kart desenvolvido em Node.js para desafio da DIO",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+     "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "Viterbo Alejandro Diaz",
+  "license": "ISC",
+  "type": "commonjs"
+}
